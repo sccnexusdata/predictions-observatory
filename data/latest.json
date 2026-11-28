@@ -95,234 +95,234 @@
     "method_note": "Deterministic structured-data baseline using official rating, recent form, weight, recency, age/progression and a bounded Chester draw prior. It is a research baseline, not a validated betting model.",
     "model_status": "PROVISIONAL_TRANSPARENT_HEURISTIC",
     "prospective_freeze": true,
-    "state": "PREDICTION_FROZEN"
+    "state": "EVALUATED"
   },
-  "generated_at_utc": "2026-11-28T15:45:06.212877+00:00",
+  "generated_at_utc": "2026-11-28T16:11:43.182147+00:00",
   "latest_card": {
-    "date": "2026-11-21",
+    "date": "2026-11-28",
     "races": [
       {
-        "course": "Haydock",
+        "course": "Newcastle",
         "leg": 1,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 7,
+            "finish_position": 8,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "7",
-            "selection": "North Shore",
+            "result_code": "8",
+            "selection": "Il Est Francais",
             "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.07295
+            "winner_probability": 0.12515
           },
           "transparent_baseline": {
-            "finish_position": 7,
+            "finish_position": 8,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "7",
-            "selection": "North Shore",
+            "result_code": "8",
+            "selection": "Il Est Francais",
             "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.12791671860856252
+            "winner_probability": 0.12077179747425251
           }
         },
-        "off_time": "1:15",
-        "race_name": "Betfair Supports Safer Gambling Week Newton Novices' Hurdle Race (Grade 2) (GBB Race)",
-        "winner": "Kingofthefrontier (GB)"
+        "off_time": "1:25",
+        "race_name": "SES Engineering Powering Past The Rehearsal Handicap Steeple Chase (Premier Handicap) (GBB Race)",
+        "winner": "First Confession (IRE)"
       },
       {
-        "course": "Ascot",
+        "course": "Newbury",
         "leg": 2,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 2,
+            "finish_position": null,
             "label": "Quant Shadow",
-            "non_finish": false,
-            "result_code": "2",
-            "selection": "Lucky Place",
-            "top3_hit": true,
+            "non_finish": true,
+            "result_code": "PU",
+            "selection": "Too Bossy For Us",
+            "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.1274
+            "winner_probability": 0.0442
           },
           "transparent_baseline": {
-            "finish_position": 2,
+            "finish_position": null,
             "label": "Transparent baseline",
-            "non_finish": false,
-            "result_code": "2",
-            "selection": "Lucky Place",
-            "top3_hit": true,
+            "non_finish": true,
+            "result_code": "PU",
+            "selection": "Too Bossy For Us",
+            "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.2597643472307745
+            "winner_probability": 0.04602131822742287
           }
         },
-        "off_time": "1:30",
-        "race_name": "Ladbrokes Ascot Hurdle Race (Grade 2) (Registered As The Ascot Hurdle Race) (GBB Race)",
-        "winner": "Kateira (GB)"
+        "off_time": "1:40",
+        "race_name": "Coral \"Bet£10 Get£50 Sign Up Offer\" Handicap Hurdle Race (GBB Race)",
+        "winner": "Fingle Bridge (IRE)"
       },
       {
-        "course": "Haydock",
+        "course": "Newcastle",
         "leg": 3,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 6,
+            "finish_position": 1,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "6",
-            "selection": "Give It To Me Oj",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.1518
+            "result_code": "1",
+            "selection": "Alexei",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.6758500000000001
           },
           "transparent_baseline": {
-            "finish_position": 6,
+            "finish_position": 1,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "6",
-            "selection": "Give It To Me Oj",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.16300404513298383
+            "result_code": "1",
+            "selection": "Alexei",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.3324476507024522
           }
         },
-        "off_time": "1:50",
-        "race_name": "Best Odds On The Betfair Exchange Handicap Hurdle Race (GBB Race)",
-        "winner": "Kocktail Bleu (FR)"
+        "off_time": "2:00",
+        "race_name": "Bowmer And Kirkland We Build As One Fighting Fifth Hurdle Race (Grade 1) (GBB Race)",
+        "winner": "Alexei (GER)"
       },
       {
-        "course": "Haydock",
+        "course": "Newbury",
         "leg": 4,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 1,
+            "finish_position": null,
             "label": "Quant Shadow",
-            "non_finish": false,
-            "result_code": "1",
-            "selection": "Matty's Getaway",
-            "top3_hit": true,
-            "winner_hit": true,
-            "winner_probability": 0.49205
+            "non_finish": true,
+            "result_code": "PU",
+            "selection": "Idaho Sun",
+            "top3_hit": false,
+            "winner_hit": false,
+            "winner_probability": 0.0663
           },
           "transparent_baseline": {
-            "finish_position": 1,
+            "finish_position": 2,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "1",
-            "selection": "Matty's Getaway",
+            "result_code": "2",
+            "selection": "White Noise",
             "top3_hit": true,
-            "winner_hit": true,
-            "winner_probability": 0.1767717986157493
+            "winner_hit": false,
+            "winner_probability": 0.12178814526579666
           }
         },
-        "off_time": "2:25",
-        "race_name": "Betfair Stayers' Red Rose Handicap Hurdle Race (Premier Handicap) (GBB Race)",
-        "winner": "Matty's Getaway (IRE)"
+        "off_time": "2:20",
+        "race_name": "Coral Racing Club Intermediate Handicap Hurdle Race (Registered As The Gerry Feilden) (Premier Handicap) (GBB Race)",
+        "winner": "Mondo Man (GB)"
       },
       {
-        "course": "Haydock",
+        "course": "Newcastle",
         "leg": 5,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 5,
+            "finish_position": 7,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "5",
-            "selection": "Affordale Fury",
+            "result_code": "7",
+            "selection": "Tiddesley Wood",
             "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.33975
+            "winner_probability": 0.1645
           },
           "transparent_baseline": {
-            "finish_position": 5,
+            "finish_position": 7,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "5",
-            "selection": "Affordale Fury",
+            "result_code": "7",
+            "selection": "Tiddesley Wood",
             "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.1834027396342695
+            "winner_probability": 0.12264629909783317
           }
         },
-        "off_time": "3:00",
-        "race_name": "Betfair Steeple Chase (Grade 1) (Registered As The Lancashire Steeple Chase) (GBB Race)",
-        "winner": "Grey Dawning (IRE)"
+        "off_time": "2:35",
+        "race_name": "Ryder & Cundall Designed To Go The Distance Handicap Hurdle Race",
+        "winner": "Las Canals (FR)"
       },
       {
-        "course": "Ascot",
+        "course": "Newbury",
         "leg": 6,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 1,
+            "finish_position": null,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "1",
-            "selection": "Vanderpoel",
-            "top3_hit": true,
-            "winner_hit": true,
-            "winner_probability": 0.43175
+            "result_code": "UNMATCHED",
+            "selection": "Masaccio",
+            "top3_hit": false,
+            "winner_hit": false,
+            "winner_probability": 0.1558
           },
           "transparent_baseline": {
-            "finish_position": 1,
+            "finish_position": null,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "1",
-            "selection": "Vanderpoel",
-            "top3_hit": true,
-            "winner_hit": true,
-            "winner_probability": 0.23334068231630967
+            "result_code": "UNMATCHED",
+            "selection": "Masaccio",
+            "top3_hit": false,
+            "winner_hit": false,
+            "winner_probability": 0.08163164936053048
           }
         },
-        "off_time": "3:18",
-        "race_name": "Vietti Barolo Hurst Park Handicap Steeple Chase (Premier Handicap) (GBB Race)",
-        "winner": "Vanderpoel (IRE)"
+        "off_time": "3:00",
+        "race_name": "Coral Gold Cup Handicap Steeple Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)",
+        "winner": "Wendigo (FR)"
       },
       {
-        "course": "Haydock",
+        "course": "Newbury",
         "leg": 7,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 4,
+            "finish_position": 6,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "4",
-            "selection": "Caughtinyourtrance",
+            "result_code": "6",
+            "selection": "Breaking Cover",
             "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.2095
+            "winner_probability": 0.0377
           },
           "transparent_baseline": {
-            "finish_position": 4,
+            "finish_position": 6,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "4",
-            "selection": "Caughtinyourtrance",
+            "result_code": "6",
+            "selection": "Breaking Cover",
             "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.19820242256664555
+            "winner_probability": 0.06275432242992636
           }
         },
-        "off_time": "3:35",
-        "race_name": "Betfair Backs Opinions Handicap Steeple Chase (GBB Race)",
-        "winner": "Chasingouttheblues (IRE)"
+        "off_time": "3:38",
+        "race_name": "Coral \"Pipped-At-The-Post\" And Win Handicap Steeple Chase (For The Jim Joel Memorial Trophy) (GBB Race)",
+        "winner": "Pleasington (IRE)"
       }
     ],
     "source": {
       "endpoint": "/v1/results/today/free",
-      "payload_sha256": "2afadc25a2710747bf9753cae567941b54a86a58c88f362425c201587d1f5018",
+      "payload_sha256": "4656afe6e357f0a138cec057ea13b5409c6622507267bce7b76ae11d1e9cfc48",
       "provider": "The Racing API",
-      "retrieved_at_utc": "2026-11-21T23:57:19.588868+00:00"
+      "retrieved_at_utc": "2026-11-28T16:11:18.136050+00:00"
     }
   },
   "ledger": {
-    "cards_evaluated": 7,
-    "cards_with_evaluation": 7,
-    "complete_cards": 6,
+    "cards_evaluated": 8,
+    "cards_with_evaluation": 8,
+    "complete_cards": 7,
     "diagnostic_checkpoints": [
       {
         "cards": 5,
@@ -346,9 +346,9 @@
       }
     ],
     "first_card": "2026-08-22",
-    "fully_reconciled_cards": 6,
-    "latest_card": "2026-11-21",
-    "race_legs_evaluated": 46,
+    "fully_reconciled_cards": 7,
+    "latest_card": "2026-11-28",
+    "race_legs_evaluated": 53,
     "retuning_threshold_cards": 50,
     "retuning_threshold_legs": 350
   },
@@ -367,27 +367,27 @@
     },
     "quant_shadow": {
       "label": "Quant Shadow",
-      "legs_scored": 44,
-      "mean_brier_score": 0.820197,
-      "mean_finish_position": 5.395,
-      "mean_log_loss": 2.086317,
-      "non_finishes": 1,
-      "top3_finishes": 23,
-      "top3_rate": 0.5227272727272727,
-      "win_rate": 0.3181818181818182,
-      "wins": 14
+      "legs_scored": 50,
+      "mean_brier_score": 0.825046,
+      "mean_finish_position": 5.404,
+      "mean_log_loss": 2.10367,
+      "non_finishes": 3,
+      "top3_finishes": 24,
+      "top3_rate": 0.48,
+      "win_rate": 0.3,
+      "wins": 15
     },
     "transparent_baseline": {
       "label": "Transparent baseline",
-      "legs_scored": 44,
-      "mean_brier_score": 0.842103,
-      "mean_finish_position": 5.209,
-      "mean_log_loss": 2.105809,
-      "non_finishes": 1,
-      "top3_finishes": 23,
-      "top3_rate": 0.5227272727272727,
-      "win_rate": 0.29545454545454547,
-      "wins": 13
+      "legs_scored": 50,
+      "mean_brier_score": 0.843113,
+      "mean_finish_position": 5.167,
+      "mean_log_loss": 2.118436,
+      "non_finishes": 2,
+      "top3_finishes": 25,
+      "top3_rate": 0.5,
+      "win_rate": 0.28,
+      "wins": 14
     }
   },
   "principles": [
@@ -406,6 +406,38 @@
     "status": "RESEARCH / FORWARD VALIDATION"
   },
   "recent_cards": [
+    {
+      "complete": true,
+      "completed_results": 7,
+      "date": "2026-11-28",
+      "itv7_legs": 7,
+      "models": {
+        "frozen_scc": {
+          "label": "SCC Core",
+          "legs_scored": 0,
+          "mean_brier_score": null,
+          "mean_log_loss": null,
+          "top3_finishes": 0,
+          "wins": 0
+        },
+        "quant_shadow": {
+          "label": "Quant Shadow",
+          "legs_scored": 6,
+          "mean_brier_score": 0.860602,
+          "mean_log_loss": 2.230927,
+          "top3_finishes": 1,
+          "wins": 1
+        },
+        "transparent_baseline": {
+          "label": "Transparent baseline",
+          "legs_scored": 6,
+          "mean_brier_score": 0.850521,
+          "mean_log_loss": 2.211038,
+          "top3_finishes": 2,
+          "wins": 1
+        }
+      }
+    },
     {
       "complete": true,
       "completed_results": 7,

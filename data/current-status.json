@@ -1,14 +1,9 @@
 {
+  "completed_results": 7,
   "date": "2026-11-28",
-  "first_off_utc": "2026-11-28T13:25:00+00:00",
-  "generated_at_utc": "2026-11-28T00:32:31.915603+00:00",
-  "matched_legs": 7,
-  "message": "Seven-leg ITV7 card captured and model outputs frozen.",
-  "models": [
-    "transparent-baseline-v1",
-    "quant-shadow-v1"
-  ],
-  "prospective_freeze": true,
+  "generated_at_utc": "2026-11-28T16:11:20.947445+00:00",
+  "itv7_legs": 7,
+  "message": "All seven ITV7 legs evaluated.",
   "schema_version": "1.0",
-  "state": "PREDICTION_FROZEN"
+  "state": "EVALUATED"
 }

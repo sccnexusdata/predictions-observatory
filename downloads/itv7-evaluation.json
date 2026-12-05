@@ -21,7 +21,7 @@
       "multiclass_brier_score"
     ]
   },
-  "generated_at_utc": "2026-12-05T22:15:42.204503+00:00",
+  "generated_at_utc": "2026-12-05T23:15:26.805169+00:00",
   "legs": [
     {
       "baseline": {
@@ -337,7 +337,7 @@
     "endpoint": "/v1/results/today/free",
     "payload_sha256": "3e00c634fe1fc7baa2919e2724a8a2a210b93967fbac043f4a1d5e475b2a00f4",
     "provider": "The Racing API",
-    "retrieved_at_utc": "2026-12-05T22:15:40.397134+00:00"
+    "retrieved_at_utc": "2026-12-05T23:15:25.163707+00:00"
   },
   "schema_version": "1.1"
 }

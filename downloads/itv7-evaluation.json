@@ -21,7 +21,7 @@
       "multiclass_brier_score"
     ]
   },
-  "generated_at_utc": "2026-12-05T16:22:22.446483+00:00",
+  "generated_at_utc": "2026-12-05T22:15:42.204503+00:00",
   "legs": [
     {
       "baseline": {
@@ -335,9 +335,9 @@
   "report_type": "ITV7_POST_RACE_EVALUATION",
   "results_source": {
     "endpoint": "/v1/results/today/free",
-    "payload_sha256": "8c2f40fcaecbc33a45e05a30dcfaf73b9ebbbb61dfa5d576bc2c9d74a3f4b1da",
+    "payload_sha256": "3e00c634fe1fc7baa2919e2724a8a2a210b93967fbac043f4a1d5e475b2a00f4",
     "provider": "The Racing API",
-    "retrieved_at_utc": "2026-12-05T16:22:19.762902+00:00"
+    "retrieved_at_utc": "2026-12-05T22:15:40.397134+00:00"
   },
   "schema_version": "1.1"
 }

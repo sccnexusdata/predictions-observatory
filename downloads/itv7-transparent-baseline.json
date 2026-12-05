@@ -1,89 +1,89 @@
 {
   "competition": "ITV7",
-  "date": "2026-11-28",
-  "first_off_utc": "2026-11-28T13:25:00+00:00",
-  "generated_at_utc": "2026-11-28T00:32:31.371613+00:00",
+  "date": "2026-12-05",
+  "first_off_utc": "2026-12-05T12:55:00+00:00",
+  "generated_at_utc": "2026-12-05T02:05:57.688393+00:00",
   "integrity": {
     "prospective_freeze": true,
     "rule": "Do not rewrite after the first ITV7 leg begins; later analysis belongs in post-race evaluation."
   },
   "legs": [
     {
-      "course": "Newcastle",
-      "horse_id": "hrs_27821493",
+      "course": "Aintree",
+      "horse_id": "hrs_29538677",
       "leg": 1,
       "market_reference_odds": null,
-      "model_probability": 0.14571407097667832,
-      "off": "13:25",
-      "race": "SES Engineering Powering Past The Rehearsal Handicap Steeple Chase (Premier Handicap) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 14.57%. Among the strongest official ratings; race-fit recency window.",
-      "selection": "Il Est Francais"
+      "model_probability": 0.14735429189523144,
+      "off": "12:55",
+      "race": "William Hill Half A Mill Becher Handicap Steeple Chase (Premier Handicap) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 14.74%. Among the strongest official ratings; won latest recorded run; fitness after a long break is a question.",
+      "selection": "Spillane's Tower"
     },
     {
-      "course": "Newbury",
-      "horse_id": "hrs_36878821",
+      "course": "Sandown",
+      "horse_id": "hrs_35767767",
       "leg": 2,
       "market_reference_odds": null,
-      "model_probability": 0.07207620468139761,
-      "off": "13:40",
-      "race": "Coral \"Bet£10 Get£50 Sign Up Offer\" Handicap Hurdle Race (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 7.21%. Among the strongest official ratings; race-fit recency window.",
-      "selection": "Too Bossy For Us"
+      "model_probability": 0.15861185117282695,
+      "off": "13:10",
+      "race": "Pertemps Network Handicap Hurdle Race (Pertemps Hurdle Series Qualifier) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 15.86%. Among the strongest official ratings; won latest recorded run; fitness after a long break is a question.",
+      "selection": "Lud'or"
     },
     {
-      "course": "Newcastle",
-      "horse_id": "hrs_39208155",
+      "course": "Aintree",
+      "horse_id": "hrs_57103410",
       "leg": 3,
       "market_reference_odds": null,
-      "model_probability": 0.3324476507024522,
-      "off": "14:00",
-      "race": "Bowmer And Kirkland We Build As One Fighting Fifth Hurdle Race (Grade 1) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 33.24%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
-      "selection": "Alexei"
+      "model_probability": 0.2742221845343126,
+      "off": "14:05",
+      "race": "William Hill Wirral Juvenile Hurdle Race (Listed Race) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 27.42%. Among the strongest official ratings; younger profile with scope to progress; race-fit recency window.",
+      "selection": "Magnetude"
     },
     {
-      "course": "Newbury",
-      "horse_id": "hrs_49577822",
+      "course": "Sandown",
+      "horse_id": "hrs_28550879",
       "leg": 4,
       "market_reference_odds": null,
-      "model_probability": 0.16049111293408266,
+      "model_probability": 0.27858182028246836,
       "off": "14:20",
-      "race": "Coral Racing Club Intermediate Handicap Hurdle Race (Registered As The Gerry Feilden) (Premier Handicap) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 16.05%. race-fit recency window.",
-      "selection": "White Noise"
+      "race": "Betfair Tingle Creek Steeple Chase (Grade 1) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 27.86%. Among the strongest official ratings; won latest recorded run; fitness after a long break is a question.",
+      "selection": "Il Etait Temps"
     },
     {
-      "course": "Newcastle",
-      "horse_id": "hrs_37096108",
+      "course": "Aintree",
+      "horse_id": "hrs_21526708",
       "leg": 5,
       "market_reference_odds": null,
-      "model_probability": 0.1358734901323571,
-      "off": "14:35",
-      "race": "Ryder & Cundall Designed To Go The Distance Handicap Hurdle Race",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 13.59%. Among the strongest official ratings; race-fit recency window.",
-      "selection": "Tiddesley Wood"
+      "model_probability": 0.11878824451803621,
+      "off": "14:40",
+      "race": "William Hill Grand Sefton Handicap Steeple Chase (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 11.88%. recent placed form; race-fit recency window.",
+      "selection": "Mahons Glory"
     },
     {
-      "course": "Newbury",
-      "horse_id": "hrs_16761871",
+      "course": "Sandown",
+      "horse_id": "hrs_19501314",
       "leg": 6,
       "market_reference_odds": null,
-      "model_probability": 0.08489438391070404,
+      "model_probability": 0.13419518316733076,
       "off": "15:00",
-      "race": "Coral Gold Cup Handicap Steeple Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 8.49%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
-      "selection": "Masaccio"
+      "race": "Betfair Backs Opinions Handicap Hurdle Race (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 13.42%. Among the strongest official ratings; recent placed form; fitness after a long break is a question.",
+      "selection": "Nemean Lion"
     },
     {
-      "course": "Newbury",
-      "horse_id": "hrs_28903728",
+      "course": "Sandown",
+      "horse_id": "hrs_22642018",
       "leg": 7,
       "market_reference_odds": null,
-      "model_probability": 0.11763044807530014,
-      "off": "15:38",
-      "race": "Coral \"Pipped-At-The-Post\" And Win Handicap Steeple Chase (For The Jim Joel Memorial Trophy) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 11.76%. Among the strongest official ratings; race-fit recency window.",
-      "selection": "Breaking Cover"
+      "model_probability": 0.1848407547817005,
+      "off": "15:33",
+      "race": "Betfair Exchange London National Handicap Steeple Chase (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 18.48%. Among the strongest official ratings; race-fit recency window.",
+      "selection": "Marble Sands"
     }
   ],
   "method": {
@@ -92,15 +92,15 @@
     "note": "Deterministic structured-data baseline using official rating, recent form, weight, recency, age/progression and a bounded Chester draw prior. It is a research baseline, not a validated betting model."
   },
   "model_status": "PROVISIONAL_TRANSPARENT_HEURISTIC",
-  "prediction_id": "itv7-2026-11-28-transparent-baseline-v1",
+  "prediction_id": "itv7-2026-12-05-transparent-baseline-v1",
   "prospective_freeze": true,
   "schema_version": "1.0",
   "source_snapshot": {
     "endpoint": "/v1/racecards/free",
-    "itv7_manifest": "data/racing_api/2026-11-28/itv7/manifest.json",
-    "payload_sha256": "f37aa1efc67790bcf984f2bc94f283f29a26e89055a77da732d142c66cb04975",
+    "itv7_manifest": "data/racing_api/2026-12-05/itv7/manifest.json",
+    "payload_sha256": "791b3680a4796a610a74be1148d2bfd900ce368af85fedc392106502999d6bad",
     "provider": "The Racing API",
-    "retrieved_at_utc": "2026-11-28T00:32:28.610944+00:00"
+    "retrieved_at_utc": "2026-12-05T02:05:55.135846+00:00"
   },
   "status": "FROZEN_PRE_RACE"
 }

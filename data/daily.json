@@ -1,9 +1,9 @@
 {
   "current": {
     "abstentions": 22,
-    "completed_results": 6,
+    "completed_results": 7,
     "date": "2026-12-10",
-    "evaluation_complete": false,
+    "evaluation_complete": true,
     "first_off_utc": "2026-12-10T11:55:00+00:00",
     "generated_at_utc": "2026-12-10T09:03:58.098173+00:00",
     "missing_winner_sp": 3,
@@ -85,18 +85,18 @@
         "shadow_selection": "Fidendum"
       }
     ],
-    "settled_selections": 6,
+    "settled_selections": 7,
     "status": "FROZEN_PRE_RACE",
-    "units_staked_with_known_return": 3,
+    "units_staked_with_known_return": 4,
     "wins": 3
   },
-  "generated_at_utc": "2026-12-10T19:38:41.516567+00:00",
+  "generated_at_utc": "2026-12-10T23:18:11.661339+00:00",
   "history": [
     {
       "abstentions": 22,
-      "completed_results": 6,
+      "completed_results": 7,
       "date": "2026-12-10",
-      "evaluation_complete": false,
+      "evaluation_complete": true,
       "first_off_utc": "2026-12-10T11:55:00+00:00",
       "generated_at_utc": "2026-12-10T09:03:58.098173+00:00",
       "missing_winner_sp": 3,
@@ -106,9 +106,9 @@
       "prospective_freeze": true,
       "races_reviewed": 29,
       "roi": null,
-      "settled_selections": 6,
+      "settled_selections": 7,
       "status": "FROZEN_PRE_RACE",
-      "units_staked_with_known_return": 3,
+      "units_staked_with_known_return": 4,
       "wins": 3
     },
     {
@@ -1782,9 +1782,9 @@
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 10,
       "roi": null,
-      "settled_selections": 43,
-      "strike_rate": 0.27907,
-      "units_staked_with_known_return": 31,
+      "settled_selections": 44,
+      "strike_rate": 0.272727,
+      "units_staked_with_known_return": 32,
       "wins": 12
     },
     {
@@ -1838,10 +1838,10 @@
     "betting_roi_status": "NOT_CERTIFIED_INCOMPLETE_RESULTS_OR_PRICES",
     "missing_winner_sp": 58,
     "official_selections": 383,
-    "result_reconciliation_rate": 0.490862,
-    "settled_selections": 188,
-    "unreconciled_selections": 195,
-    "win_strike_rate_on_evaluated": 0.308511,
+    "result_reconciliation_rate": 0.493473,
+    "settled_selections": 189,
+    "unreconciled_selections": 194,
+    "win_strike_rate_on_evaluated": 0.306878,
     "wins": 58
   },
   "schema_version": "1.0",
@@ -1857,9 +1857,9 @@
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 4,
       "roi": null,
-      "settled_selections": 18,
-      "strike_rate": 0.388889,
-      "units_staked_with_known_return": 11,
+      "settled_selections": 19,
+      "strike_rate": 0.368421,
+      "units_staked_with_known_return": 12,
       "wins": 7
     },
     {

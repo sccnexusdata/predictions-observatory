@@ -1,12 +1,12 @@
 {
   "current": {
     "abstentions": 18,
-    "completed_results": 6,
+    "completed_results": 7,
     "date": "2026-12-14",
-    "evaluation_complete": false,
+    "evaluation_complete": true,
     "first_off_utc": "2026-12-14T11:12:00+00:00",
     "generated_at_utc": "2026-12-14T04:30:20.908864+00:00",
-    "missing_winner_sp": 4,
+    "missing_winner_sp": 5,
     "net_units": null,
     "official_selections": 7,
     "profitability_status": "INCOMPLETE_WINNER_PRICES",
@@ -85,31 +85,31 @@
         "shadow_selection": "Mr Rocco"
       }
     ],
-    "settled_selections": 6,
+    "settled_selections": 7,
     "status": "FROZEN_PRE_RACE",
     "units_staked_with_known_return": 2,
-    "wins": 4
+    "wins": 5
   },
-  "generated_at_utc": "2026-12-14T20:43:54.512502+00:00",
+  "generated_at_utc": "2026-12-14T20:47:47.384883+00:00",
   "history": [
     {
       "abstentions": 18,
-      "completed_results": 6,
+      "completed_results": 7,
       "date": "2026-12-14",
-      "evaluation_complete": false,
+      "evaluation_complete": true,
       "first_off_utc": "2026-12-14T11:12:00+00:00",
       "generated_at_utc": "2026-12-14T04:30:20.908864+00:00",
-      "missing_winner_sp": 4,
+      "missing_winner_sp": 5,
       "net_units": null,
       "official_selections": 7,
       "profitability_status": "INCOMPLETE_WINNER_PRICES",
       "prospective_freeze": true,
       "races_reviewed": 25,
       "roi": null,
-      "settled_selections": 6,
+      "settled_selections": 7,
       "status": "FROZEN_PRE_RACE",
       "units_staked_with_known_return": 2,
-      "wins": 4
+      "wins": 5
     },
     {
       "abstentions": 15,
@@ -1851,17 +1851,17 @@
     {
       "days_recorded": 14,
       "late_or_invalid_days": 0,
-      "missing_winner_sp": 19,
+      "missing_winner_sp": 20,
       "net_units": null,
       "official_selections": 73,
       "period": "2026-12",
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 14,
       "roi": null,
-      "settled_selections": 68,
-      "strike_rate": 0.279412,
+      "settled_selections": 69,
+      "strike_rate": 0.289855,
       "units_staked_with_known_return": 49,
-      "wins": 19
+      "wins": 20
     },
     {
       "days_recorded": 30,
@@ -1912,13 +1912,13 @@
   "performance": {
     "betting_roi": null,
     "betting_roi_status": "NOT_CERTIFIED_INCOMPLETE_RESULTS_OR_PRICES",
-    "missing_winner_sp": 65,
+    "missing_winner_sp": 66,
     "official_selections": 409,
-    "result_reconciliation_rate": 0.520782,
-    "settled_selections": 213,
-    "unreconciled_selections": 196,
-    "win_strike_rate_on_evaluated": 0.305164,
-    "wins": 65
+    "result_reconciliation_rate": 0.523227,
+    "settled_selections": 214,
+    "unreconciled_selections": 195,
+    "win_strike_rate_on_evaluated": 0.308411,
+    "wins": 66
   },
   "schema_version": "1.0",
   "scope": "THE_RACING_API_DAILY_FEED",
@@ -1926,17 +1926,17 @@
     {
       "days_recorded": 1,
       "late_or_invalid_days": 0,
-      "missing_winner_sp": 4,
+      "missing_winner_sp": 5,
       "net_units": null,
       "official_selections": 7,
       "period": "2026-W51",
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 1,
       "roi": null,
-      "settled_selections": 6,
-      "strike_rate": 0.666667,
+      "settled_selections": 7,
+      "strike_rate": 0.714286,
       "units_staked_with_known_return": 2,
-      "wins": 4
+      "wins": 5
     },
     {
       "days_recorded": 7,

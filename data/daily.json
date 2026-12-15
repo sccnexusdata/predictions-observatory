@@ -3,7 +3,7 @@
     "abstentions": 9,
     "completed_results": 0,
     "date": "2026-12-15",
-    "evaluation_complete": false,
+    "evaluation_complete": true,
     "first_off_utc": "2026-12-15T16:30:00+00:00",
     "generated_at_utc": "2026-12-15T02:25:03.504853+00:00",
     "missing_winner_sp": 0,
@@ -19,13 +19,13 @@
     "units_staked_with_known_return": 0,
     "wins": 0
   },
-  "generated_at_utc": "2026-12-15T20:15:24.094187+00:00",
+  "generated_at_utc": "2026-12-15T20:19:29.415970+00:00",
   "history": [
     {
       "abstentions": 9,
       "completed_results": 0,
       "date": "2026-12-15",
-      "evaluation_complete": false,
+      "evaluation_complete": true,
       "first_off_utc": "2026-12-15T16:30:00+00:00",
       "generated_at_utc": "2026-12-15T02:25:03.504853+00:00",
       "missing_winner_sp": 0,

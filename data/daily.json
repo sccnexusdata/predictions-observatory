@@ -1,18 +1,18 @@
 {
   "current": {
     "abstentions": 35,
-    "completed_results": 0,
+    "completed_results": 3,
     "date": "2026-12-19",
-    "evaluation_complete": false,
+    "evaluation_complete": true,
     "first_off_utc": "2026-12-19T11:40:00+00:00",
     "generated_at_utc": "2026-12-19T10:30:32.924687+00:00",
     "missing_winner_sp": 0,
-    "net_units": null,
+    "net_units": -3.0,
     "official_selections": 3,
-    "profitability_status": "INCOMPLETE_EVALUATION",
+    "profitability_status": "COMPLETE_SETTLED_RETURNS",
     "prospective_freeze": true,
     "races_reviewed": 38,
-    "roi": null,
+    "roi": -1.0,
     "selections": [
       {
         "course": "Haydock",
@@ -45,30 +45,30 @@
         "shadow_selection": "On A Boat That Day"
       }
     ],
-    "settled_selections": 0,
+    "settled_selections": 3,
     "status": "FROZEN_PRE_RACE",
-    "units_staked_with_known_return": 0,
+    "units_staked_with_known_return": 3,
     "wins": 0
   },
-  "generated_at_utc": "2026-12-19T14:56:41.201874+00:00",
+  "generated_at_utc": "2026-12-19T19:03:48.169668+00:00",
   "history": [
     {
       "abstentions": 35,
-      "completed_results": 0,
+      "completed_results": 3,
       "date": "2026-12-19",
-      "evaluation_complete": false,
+      "evaluation_complete": true,
       "first_off_utc": "2026-12-19T11:40:00+00:00",
       "generated_at_utc": "2026-12-19T10:30:32.924687+00:00",
       "missing_winner_sp": 0,
-      "net_units": null,
+      "net_units": -3.0,
       "official_selections": 3,
-      "profitability_status": "INCOMPLETE_EVALUATION",
+      "profitability_status": "COMPLETE_SETTLED_RETURNS",
       "prospective_freeze": true,
       "races_reviewed": 38,
-      "roi": null,
-      "settled_selections": 0,
+      "roi": -1.0,
+      "settled_selections": 3,
       "status": "FROZEN_PRE_RACE",
-      "units_staked_with_known_return": 0,
+      "units_staked_with_known_return": 3,
       "wins": 0
     },
     {
@@ -1913,9 +1913,9 @@
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 19,
       "roi": null,
-      "settled_selections": 82,
-      "strike_rate": 0.268293,
-      "units_staked_with_known_return": 60,
+      "settled_selections": 85,
+      "strike_rate": 0.258824,
+      "units_staked_with_known_return": 63,
       "wins": 22
     },
     {
@@ -1969,10 +1969,10 @@
     "betting_roi_status": "NOT_CERTIFIED_INCOMPLETE_RESULTS_OR_PRICES",
     "missing_winner_sp": 68,
     "official_selections": 425,
-    "result_reconciliation_rate": 0.534118,
-    "settled_selections": 227,
-    "unreconciled_selections": 198,
-    "win_strike_rate_on_evaluated": 0.299559,
+    "result_reconciliation_rate": 0.541176,
+    "settled_selections": 230,
+    "unreconciled_selections": 195,
+    "win_strike_rate_on_evaluated": 0.295652,
     "wins": 68
   },
   "schema_version": "1.0",
@@ -1988,9 +1988,9 @@
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 6,
       "roi": null,
-      "settled_selections": 20,
-      "strike_rate": 0.35,
-      "units_staked_with_known_return": 13,
+      "settled_selections": 23,
+      "strike_rate": 0.304348,
+      "units_staked_with_known_return": 16,
       "wins": 7
     },
     {

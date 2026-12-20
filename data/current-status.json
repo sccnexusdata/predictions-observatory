@@ -1,9 +1,7 @@
 {
-  "completed_results": 7,
-  "date": "2026-12-19",
-  "generated_at_utc": "2026-12-19T20:16:08.748803+00:00",
-  "itv7_legs": 7,
-  "message": "All seven ITV7 legs evaluated.",
+  "date": "2026-12-20",
+  "generated_at_utc": "2026-12-20T10:03:23.298477+00:00",
+  "message": "Racecards captured, but no seven-leg ITV7 fixture could be verified and reconciled. No prediction was generated.",
   "schema_version": "1.0",
-  "state": "EVALUATED"
+  "state": "NO_FIXTURE_SPEC"
 }

@@ -1,18 +1,18 @@
 {
   "current": {
     "abstentions": 20,
-    "completed_results": 0,
+    "completed_results": 3,
     "date": "2026-12-22",
-    "evaluation_complete": false,
+    "evaluation_complete": true,
     "first_off_utc": "2026-12-22T12:15:00+00:00",
     "generated_at_utc": "2026-12-22T11:05:27.974133+00:00",
     "missing_winner_sp": 0,
-    "net_units": null,
+    "net_units": -3.0,
     "official_selections": 3,
-    "profitability_status": "INCOMPLETE_EVALUATION",
+    "profitability_status": "COMPLETE_SETTLED_RETURNS",
     "prospective_freeze": true,
     "races_reviewed": 23,
-    "roi": null,
+    "roi": -1.0,
     "selections": [
       {
         "course": "Lingfield",
@@ -45,30 +45,30 @@
         "shadow_selection": "Myluckymaker"
       }
     ],
-    "settled_selections": 0,
+    "settled_selections": 3,
     "status": "FROZEN_PRE_RACE",
-    "units_staked_with_known_return": 0,
+    "units_staked_with_known_return": 3,
     "wins": 0
   },
-  "generated_at_utc": "2026-12-22T14:28:41.273841+00:00",
+  "generated_at_utc": "2026-12-22T16:36:57.676598+00:00",
   "history": [
     {
       "abstentions": 20,
-      "completed_results": 0,
+      "completed_results": 3,
       "date": "2026-12-22",
-      "evaluation_complete": false,
+      "evaluation_complete": true,
       "first_off_utc": "2026-12-22T12:15:00+00:00",
       "generated_at_utc": "2026-12-22T11:05:27.974133+00:00",
       "missing_winner_sp": 0,
-      "net_units": null,
+      "net_units": -3.0,
       "official_selections": 3,
-      "profitability_status": "INCOMPLETE_EVALUATION",
+      "profitability_status": "COMPLETE_SETTLED_RETURNS",
       "prospective_freeze": true,
       "races_reviewed": 23,
-      "roi": null,
-      "settled_selections": 0,
+      "roi": -1.0,
+      "settled_selections": 3,
       "status": "FROZEN_PRE_RACE",
-      "units_staked_with_known_return": 0,
+      "units_staked_with_known_return": 3,
       "wins": 0
     },
     {
@@ -1970,9 +1970,9 @@
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 22,
       "roi": null,
-      "settled_selections": 93,
-      "strike_rate": 0.258065,
-      "units_staked_with_known_return": 69,
+      "settled_selections": 96,
+      "strike_rate": 0.25,
+      "units_staked_with_known_return": 72,
       "wins": 24
     },
     {
@@ -2026,10 +2026,10 @@
     "betting_roi_status": "NOT_CERTIFIED_INCOMPLETE_RESULTS_OR_PRICES",
     "missing_winner_sp": 70,
     "official_selections": 437,
-    "result_reconciliation_rate": 0.544622,
-    "settled_selections": 238,
-    "unreconciled_selections": 199,
-    "win_strike_rate_on_evaluated": 0.294118,
+    "result_reconciliation_rate": 0.551487,
+    "settled_selections": 241,
+    "unreconciled_selections": 196,
+    "win_strike_rate_on_evaluated": 0.290456,
     "wins": 70
   },
   "schema_version": "1.0",
@@ -2045,9 +2045,9 @@
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 2,
       "roi": null,
-      "settled_selections": 3,
-      "strike_rate": 0.333333,
-      "units_staked_with_known_return": 2,
+      "settled_selections": 6,
+      "strike_rate": 0.166667,
+      "units_staked_with_known_return": 5,
       "wins": 1
     },
     {

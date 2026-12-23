@@ -1,7 +1,20 @@
 {
-  "date": "2026-12-22",
-  "generated_at_utc": "2026-12-22T23:58:22.530450+00:00",
-  "message": "No frozen ITV7 manifest exists for this date; no evaluation attempted.",
-  "schema_version": "1.0",
-  "state": "NO_MANIFEST"
+  "date": "2026-12-23",
+  "evidence": {
+    "racing_day": {
+      "date": "2026-12-23",
+      "evidence": {
+        "betfair_gb_markets": 0,
+        "bha_blank_day": true,
+        "gb_races": 0,
+        "other_races": 18
+      },
+      "reason": "the racecard has no GB race, and the BHA fixture list has no meeting and Betfair has no GB market",
+      "status": "NO_GB_RACING"
+    }
+  },
+  "generated_at_utc": "2026-12-23T05:17:02.490225+00:00",
+  "message": "No ITV7 card for this date. No prediction was generated.",
+  "schema_version": "1.1",
+  "state": "NO_ROUND_CONFIRMED"
 }

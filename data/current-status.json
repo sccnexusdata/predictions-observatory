@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "evidence": {
     "racing_day": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "evidence": {
         "betfair_gb_markets": 0,
         "bha_blank_day": true,
         "gb_races": 0,
-        "other_races": 18
+        "other_races": 8
       },
       "reason": "the racecard has no GB race, and the BHA fixture list has no meeting and Betfair has no GB market",
       "status": "NO_GB_RACING"
     }
   },
-  "generated_at_utc": "2026-12-23T14:54:00.455799+00:00",
+  "generated_at_utc": "2026-12-24T07:20:45.765188+00:00",
   "message": "No ITV7 card for this date. No prediction was generated.",
   "schema_version": "1.1",
   "state": "NO_ROUND_CONFIRMED"

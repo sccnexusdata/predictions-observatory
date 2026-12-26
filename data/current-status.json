@@ -1,20 +1,16 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "evidence": {
-    "racing_day": {
-      "date": "2026-12-25",
-      "evidence": {
-        "betfair_gb_markets": 0,
-        "bha_blank_day": true,
-        "gb_races": 0,
-        "other_races": 7
-      },
-      "reason": "the racecard has no GB race, and the BHA fixture list has no meeting and Betfair has no GB market",
-      "status": "NO_GB_RACING"
+    "listing": {
+      "checked_at_utc": "2026-12-26T07:11:53.561813+00:00",
+      "date": "2026-12-26",
+      "detail": "ValueError: Expected exactly seven ITV7 legs for 2026-12-26, found 0; looked for heading 'itv7 races for 26th december 2026'; ITV7 headings on the page: ['ITV7 Races for this Saturday', 'ITV7 Races for Saturday 26th December 2026', 'ITV7 Explained: What is it & How Do You Play?', 'Non-Broadcast ITV7 Competitions', 'ITV7 vs Accumulator Bets']",
+      "outcome": "UNREADABLE",
+      "source": "https://www.saturdayracingtips.co.uk/itv7/"
     }
   },
-  "generated_at_utc": "2026-12-25T14:46:57.449592+00:00",
+  "generated_at_utc": "2026-12-26T07:11:53.757257+00:00",
   "message": "No ITV7 card for this date. No prediction was generated.",
   "schema_version": "1.1",
-  "state": "NO_ROUND_CONFIRMED"
+  "state": "DISCOVERY_UNKNOWN"
 }

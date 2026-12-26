@@ -97,7 +97,7 @@
     "prospective_freeze": true,
     "state": "EVALUATED"
   },
-  "generated_at_utc": "2026-12-26T21:36:12.280060+00:00",
+  "generated_at_utc": "2026-12-26T23:05:06.447714+00:00",
   "latest_card": {
     "date": "2026-12-26",
     "races": [
@@ -316,7 +316,7 @@
       "endpoint": "/v1/results/today/free",
       "payload_sha256": "0d44b8baf5a2ba287e6fe7b55933f16796ef29573a20ddaf50c0859e53509f0d",
       "provider": "The Racing API",
-      "retrieved_at_utc": "2026-12-26T20:54:40.435347+00:00"
+      "retrieved_at_utc": "2026-12-26T23:04:43.823278+00:00"
     }
   },
   "ledger": {

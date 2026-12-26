@@ -95,105 +95,195 @@
     "method_note": "Deterministic structured-data baseline using official rating, recent form, weight, recency, age/progression and a bounded Chester draw prior. It is a research baseline, not a validated betting model.",
     "model_status": "PROVISIONAL_TRANSPARENT_HEURISTIC",
     "prospective_freeze": true,
-    "state": "PREDICTION_FROZEN"
+    "state": "EVALUATED"
   },
-  "generated_at_utc": "2026-12-26T20:49:47.412491+00:00",
+  "generated_at_utc": "2026-12-26T20:55:05.142198+00:00",
   "latest_card": {
-    "date": "2026-12-19",
+    "date": "2026-12-26",
     "races": [
       {
-        "course": "Haydock",
+        "course": "Aintree",
         "leg": 1,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 3,
+            "finish_position": 4,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "3",
-            "selection": "Perfect Package",
-            "top3_hit": true,
+            "result_code": "4",
+            "selection": "Kingofthefrontier",
+            "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.0049
+            "winner_probability": 0.11395
           },
           "transparent_baseline": {
-            "finish_position": 3,
+            "finish_position": 4,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "3",
-            "selection": "Perfect Package",
-            "top3_hit": true,
+            "result_code": "4",
+            "selection": "Kingofthefrontier",
+            "top3_hit": false,
             "winner_hit": false,
-            "winner_probability": 0.11751072904037599
+            "winner_probability": 0.1812424767479809
           }
         },
-        "off_time": "2:00",
-        "race_name": "Betway Mares' Novices' Hurdle (Listed Race) (Registered As The Abram Hurdle) (GBB Race)",
-        "winner": "Boombox (IRE)"
+        "off_time": "1:05",
+        "race_name": "William Hill Formby Novices' Hurdle (Grade 1) (GBB Race)",
+        "winner": "Jet Of Stars (IRE)"
       },
       {
-        "course": "Hereford",
+        "course": "Kempton",
         "leg": 2,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 6,
+            "finish_position": 1,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "6",
-            "selection": "The Kemble Brewery",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.15375
+            "result_code": "1",
+            "selection": "Sinnatra",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.79815
           },
           "transparent_baseline": {
-            "finish_position": 6,
+            "finish_position": 1,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "6",
-            "selection": "The Kemble Brewery",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.14778147822915222
+            "result_code": "1",
+            "selection": "Sinnatra",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.4290988117631232
           }
         },
-        "off_time": "2:03",
-        "race_name": "Merry Christmas Spectra Handicap Hurdle Race",
-        "winner": "Watamu (GB)"
+        "off_time": "1:20",
+        "race_name": "Ladbrokes Wayward Lad Novices' Chase (Grade 2) (GBB Race)",
+        "winner": "Sinnatra (IRE)"
       },
       {
-        "course": "Ascot",
+        "course": "Wetherby",
         "leg": 3,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
-            "finish_position": 3,
+            "finish_position": 1,
             "label": "Quant Shadow",
             "non_finish": false,
-            "result_code": "3",
-            "selection": "Impose Toi",
+            "result_code": "1",
+            "selection": "Handstands",
             "top3_hit": true,
-            "winner_hit": false,
-            "winner_probability": 0.0074
+            "winner_hit": true,
+            "winner_probability": 0.7373
           },
           "transparent_baseline": {
-            "finish_position": 3,
+            "finish_position": 1,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "3",
-            "selection": "Impose Toi",
+            "result_code": "1",
+            "selection": "Handstands",
             "top3_hit": true,
-            "winner_hit": false,
-            "winner_probability": 0.08825973581108794
+            "winner_hit": true,
+            "winner_probability": 0.2522948851819563
           }
         },
-        "off_time": "2:20",
-        "race_name": "Howden Long Walk Hurdle Race (Grade 1) (GBB Race)",
-        "winner": "Wade Out (IRE)"
+        "off_time": "1:35",
+        "race_name": "Boyle Sports Rowland Meyrick Handicap Chase (Premier Handicap) (GBB Race)",
+        "winner": "Handstands (IRE)"
       },
       {
-        "course": "Haydock",
+        "course": "Aintree",
         "leg": 4,
+        "models": {
+          "frozen_scc": null,
+          "quant_shadow": {
+            "finish_position": 7,
+            "label": "Quant Shadow",
+            "non_finish": false,
+            "result_code": "7",
+            "selection": "Ike Sport",
+            "top3_hit": false,
+            "winner_hit": false,
+            "winner_probability": 0.0531
+          },
+          "transparent_baseline": {
+            "finish_position": 7,
+            "label": "Transparent baseline",
+            "non_finish": false,
+            "result_code": "7",
+            "selection": "Ike Sport",
+            "top3_hit": false,
+            "winner_hit": false,
+            "winner_probability": 0.09558476623645375
+          }
+        },
+        "off_time": "1:40",
+        "race_name": "William Hill Daily Bet Boosts Handicap Hurdle",
+        "winner": "Castle Ivers (IRE)"
+      },
+      {
+        "course": "Kempton",
+        "leg": 5,
+        "models": {
+          "frozen_scc": null,
+          "quant_shadow": {
+            "finish_position": 1,
+            "label": "Quant Shadow",
+            "non_finish": false,
+            "result_code": "1",
+            "selection": "Alexei",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.7164
+          },
+          "transparent_baseline": {
+            "finish_position": 1,
+            "label": "Transparent baseline",
+            "non_finish": false,
+            "result_code": "1",
+            "selection": "Alexei",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.31616044223474815
+          }
+        },
+        "off_time": "1:55",
+        "race_name": "Ladbrokes Christmas Hurdle (Grade 1) (GBB Race)",
+        "winner": "Alexei (GER)"
+      },
+      {
+        "course": "Kempton",
+        "leg": 6,
+        "models": {
+          "frozen_scc": null,
+          "quant_shadow": {
+            "finish_position": null,
+            "label": "Quant Shadow",
+            "non_finish": true,
+            "result_code": "PU",
+            "selection": "Banbridge",
+            "top3_hit": false,
+            "winner_hit": false,
+            "winner_probability": 0.201
+          },
+          "transparent_baseline": {
+            "finish_position": 1,
+            "label": "Transparent baseline",
+            "non_finish": false,
+            "result_code": "1",
+            "selection": "Lulamba",
+            "top3_hit": true,
+            "winner_hit": true,
+            "winner_probability": 0.13759469282029857
+          }
+        },
+        "off_time": "2:30",
+        "race_name": "Ladbrokes King George VI Chase (Grade 1) (GBB Race)",
+        "winner": "Lulamba (FR)"
+      },
+      {
+        "course": "Kempton",
+        "leg": 7,
         "models": {
           "frozen_scc": null,
           "quant_shadow": {
@@ -201,128 +291,38 @@
             "label": "Quant Shadow",
             "non_finish": false,
             "result_code": "2",
-            "selection": "Thomas Mor",
+            "selection": "Aguellid",
             "top3_hit": true,
             "winner_hit": false,
-            "winner_probability": 0.00465
+            "winner_probability": 0.0402
           },
           "transparent_baseline": {
-            "finish_position": 4,
+            "finish_position": 2,
             "label": "Transparent baseline",
             "non_finish": false,
-            "result_code": "4",
-            "selection": "Chasingouttheblues",
-            "top3_hit": false,
+            "result_code": "2",
+            "selection": "Aguellid",
+            "top3_hit": true,
             "winner_hit": false,
-            "winner_probability": 0.0859795925920433
+            "winner_probability": 0.0941852820297842
           }
         },
-        "off_time": "2:38",
-        "race_name": "Betway Tommy Whittle Handicap Steeple Chase (GBB Race)",
-        "winner": "Jacks Parrot (FR)"
-      },
-      {
-        "course": "Ascot",
-        "leg": 5,
-        "models": {
-          "frozen_scc": null,
-          "quant_shadow": {
-            "finish_position": 7,
-            "label": "Quant Shadow",
-            "non_finish": false,
-            "result_code": "7",
-            "selection": "Blow Your Wad",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.2032
-          },
-          "transparent_baseline": {
-            "finish_position": 7,
-            "label": "Transparent baseline",
-            "non_finish": false,
-            "result_code": "7",
-            "selection": "Blow Your Wad",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.10948699640661656
-          }
-        },
-        "off_time": "2:55",
-        "race_name": "Howden Silver Cup Handicap Steeple Chase (Premier Handicap) (GBB Race)",
-        "winner": "First Confession (IRE)"
-      },
-      {
-        "course": "Haydock",
-        "leg": 6,
-        "models": {
-          "frozen_scc": null,
-          "quant_shadow": {
-            "finish_position": 6,
-            "label": "Quant Shadow",
-            "non_finish": false,
-            "result_code": "6",
-            "selection": "Blue Carpet",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.0189
-          },
-          "transparent_baseline": {
-            "finish_position": 6,
-            "label": "Transparent baseline",
-            "non_finish": false,
-            "result_code": "6",
-            "selection": "Blue Carpet",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.10554284260911447
-          }
-        },
-        "off_time": "3:15",
-        "race_name": "Betway Merry Christmas Everyone Handicap Hurdle Race (Challenger Stayers' Hurdle Series Qualifier)",
-        "winner": "Libre De Choeur (FR)"
-      },
-      {
-        "course": "Ascot",
-        "leg": 7,
-        "models": {
-          "frozen_scc": null,
-          "quant_shadow": {
-            "finish_position": 9,
-            "label": "Quant Shadow",
-            "non_finish": false,
-            "result_code": "9",
-            "selection": "Pioneer Pete",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.001
-          },
-          "transparent_baseline": {
-            "finish_position": 9,
-            "label": "Transparent baseline",
-            "non_finish": false,
-            "result_code": "9",
-            "selection": "Pioneer Pete",
-            "top3_hit": false,
-            "winner_hit": false,
-            "winner_probability": 0.03325251491479546
-          }
-        },
-        "off_time": "3:30",
-        "race_name": "Festive Handicap Hurdle Race (Premier Handicap) (GBB Race)",
-        "winner": "Turenne (FR)"
+        "off_time": "3:07",
+        "race_name": "Ladbrokes 'Grab Today's Free Sports Bet' Novices' Limited Handicap Chase (GBB Race)",
+        "winner": "Hardly Surprising (IRE)"
       }
     ],
     "source": {
       "endpoint": "/v1/results/today/free",
-      "payload_sha256": "174986b0b3dfbeb270669fb3f2a77753c1dcfa212c6601ae58f5f8121d2e7cee",
+      "payload_sha256": "0d44b8baf5a2ba287e6fe7b55933f16796ef29573a20ddaf50c0859e53509f0d",
       "provider": "The Racing API",
-      "retrieved_at_utc": "2026-12-19T20:16:06.699405+00:00"
+      "retrieved_at_utc": "2026-12-26T20:54:40.435347+00:00"
     }
   },
   "ledger": {
-    "cards_evaluated": 10,
-    "cards_with_evaluation": 10,
-    "complete_cards": 9,
+    "cards_evaluated": 11,
+    "cards_with_evaluation": 11,
+    "complete_cards": 10,
     "diagnostic_checkpoints": [
       {
         "cards": 5,
@@ -346,9 +346,9 @@
       }
     ],
     "first_card": "2026-08-22",
-    "fully_reconciled_cards": 9,
-    "latest_card": "2026-12-19",
-    "race_legs_evaluated": 67,
+    "fully_reconciled_cards": 10,
+    "latest_card": "2026-12-26",
+    "race_legs_evaluated": 74,
     "retuning_threshold_cards": 50,
     "retuning_threshold_legs": 350
   },
@@ -367,27 +367,27 @@
     },
     "quant_shadow": {
       "label": "Quant Shadow",
-      "legs_scored": 64,
-      "mean_brier_score": 0.875492,
-      "mean_finish_position": 5.164,
-      "mean_log_loss": 2.380532,
-      "non_finishes": 3,
-      "top3_finishes": 30,
-      "top3_rate": 0.46875,
-      "win_rate": 0.265625,
-      "wins": 17
+      "legs_scored": 71,
+      "mean_brier_score": 0.856436,
+      "mean_finish_position": 4.94,
+      "mean_log_loss": 2.297799,
+      "non_finishes": 4,
+      "top3_finishes": 34,
+      "top3_rate": 0.4788732394366197,
+      "win_rate": 0.28169014084507044,
+      "wins": 20
     },
     "transparent_baseline": {
       "label": "Transparent baseline",
-      "legs_scored": 64,
-      "mean_brier_score": 0.853072,
-      "mean_finish_position": 5.032,
-      "mean_log_loss": 2.140799,
+      "legs_scored": 71,
+      "mean_brier_score": 0.843696,
+      "mean_finish_position": 4.768,
+      "mean_log_loss": 2.095598,
       "non_finishes": 2,
-      "top3_finishes": 30,
-      "top3_rate": 0.46875,
-      "win_rate": 0.234375,
-      "wins": 15
+      "top3_finishes": 35,
+      "top3_rate": 0.49295774647887325,
+      "win_rate": 0.2676056338028169,
+      "wins": 19
     }
   },
   "principles": [
@@ -406,6 +406,38 @@
     "status": "RESEARCH / FORWARD VALIDATION"
   },
   "recent_cards": [
+    {
+      "complete": true,
+      "completed_results": 7,
+      "date": "2026-12-26",
+      "itv7_legs": 7,
+      "models": {
+        "frozen_scc": {
+          "label": "SCC Core",
+          "legs_scored": 0,
+          "mean_brier_score": null,
+          "mean_log_loss": null,
+          "top3_finishes": 0,
+          "wins": 0
+        },
+        "quant_shadow": {
+          "label": "Quant Shadow",
+          "legs_scored": 7,
+          "mean_brier_score": 0.68221,
+          "mean_log_loss": 1.541378,
+          "top3_finishes": 4,
+          "wins": 3
+        },
+        "transparent_baseline": {
+          "label": "Transparent baseline",
+          "legs_scored": 7,
+          "mean_brier_score": 0.757973,
+          "mean_log_loss": 1.682332,
+          "top3_finishes": 5,
+          "wins": 4
+        }
+      }
+    },
     {
       "complete": true,
       "completed_results": 7,

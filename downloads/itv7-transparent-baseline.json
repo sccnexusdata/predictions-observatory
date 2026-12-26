@@ -1,89 +1,89 @@
 {
   "competition": "ITV7",
-  "date": "2026-12-19",
-  "first_off_utc": "2026-12-19T14:00:00+00:00",
-  "generated_at_utc": "2026-12-19T06:06:14.019301+00:00",
+  "date": "2026-12-26",
+  "first_off_utc": "2026-12-26T13:05:00+00:00",
+  "generated_at_utc": "2026-12-26T11:13:48.911661+00:00",
   "integrity": {
     "prospective_freeze": true,
     "rule": "Do not rewrite after the first ITV7 leg begins; later analysis belongs in post-race evaluation."
   },
   "legs": [
     {
-      "course": "Haydock",
-      "horse_id": "hrs_17395401926",
+      "course": "Aintree",
+      "horse_id": "hrs_62393989",
       "leg": 1,
       "market_reference_odds": null,
-      "model_probability": 0.19105418484090403,
-      "off": "14:00",
-      "race": "Betway Mares' Novices' Hurdle (Listed Race) (Registered As The Abram Hurdle) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 19.11%. won latest recorded run; race-fit recency window.",
-      "selection": "Perfect Package"
+      "model_probability": 0.28189715763831874,
+      "off": "13:05",
+      "race": "William Hill Formby Novices' Hurdle (Grade 1) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 28.19%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
+      "selection": "Kingofthefrontier"
     },
     {
-      "course": "Hereford",
-      "horse_id": "hrs_34789832",
+      "course": "Kempton",
+      "horse_id": "hrs_47098443",
       "leg": 2,
       "market_reference_odds": null,
-      "model_probability": 0.1783276172665229,
-      "off": "14:03",
-      "race": "Merry Christmas Spectra Handicap Hurdle Race",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 17.83%. Among the strongest official ratings; race-fit recency window.",
-      "selection": "The Kemble Brewery"
+      "model_probability": 0.4290988117631232,
+      "off": "13:20",
+      "race": "Ladbrokes Wayward Lad Novices' Chase (Grade 2) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 42.91%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
+      "selection": "Sinnatra"
     },
     {
-      "course": "Ascot",
-      "horse_id": "hrs_32538835",
+      "course": "Wetherby",
+      "horse_id": "hrs_37790158",
       "leg": 3,
       "market_reference_odds": null,
-      "model_probability": 0.15903643110382146,
-      "off": "14:20",
-      "race": "Howden Long Walk Hurdle Race (Grade 1) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 15.9%. Among the strongest official ratings; recent placed form; race-fit recency window.",
-      "selection": "Impose Toi"
+      "model_probability": 0.2522948851819563,
+      "off": "13:35",
+      "race": "Boyle Sports Rowland Meyrick Handicap Chase (Premier Handicap) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 25.23%. Among the strongest official ratings; recent placed form; race-fit recency window.",
+      "selection": "Handstands"
     },
     {
-      "course": "Haydock",
-      "horse_id": "hrs_39431483",
+      "course": "Aintree",
+      "horse_id": "hrs_30628402",
       "leg": 4,
       "market_reference_odds": null,
-      "model_probability": 0.16956175162833653,
-      "off": "14:38",
-      "race": "Betway Tommy Whittle Handicap Steeple Chase (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 16.96%. won latest recorded run; race-fit recency window.",
-      "selection": "Chasingouttheblues"
+      "model_probability": 0.18111702966055276,
+      "off": "13:40",
+      "race": "William Hill Daily Bet Boosts Handicap Hurdle",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 18.11%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
+      "selection": "Ike Sport"
     },
     {
-      "course": "Ascot",
-      "horse_id": "hrs_28489034",
+      "course": "Kempton",
+      "horse_id": "hrs_39208155",
       "leg": 5,
       "market_reference_odds": null,
-      "model_probability": 0.11409568031264566,
-      "off": "14:55",
-      "race": "Howden Silver Cup Handicap Steeple Chase (Premier Handicap) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 11.41%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
-      "selection": "Blow Your Wad"
+      "model_probability": 0.31616044223474815,
+      "off": "13:55",
+      "race": "Ladbrokes Christmas Hurdle (Grade 1) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 31.62%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
+      "selection": "Alexei"
     },
     {
-      "course": "Haydock",
-      "horse_id": "hrs_45759602",
+      "course": "Kempton",
+      "horse_id": "hrs_46045482",
       "leg": 6,
       "market_reference_odds": null,
-      "model_probability": 0.22973523279167785,
-      "off": "15:15",
-      "race": "Betway Merry Christmas Everyone Handicap Hurdle Race (Challenger Stayers' Hurdle Series Qualifier)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 22.97%. Among the strongest official ratings; recent placed form; race-fit recency window.",
-      "selection": "Blue Carpet"
+      "model_probability": 0.13759469282029857,
+      "off": "14:30",
+      "race": "Ladbrokes King George VI Chase (Grade 1) (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 13.76%. won latest recorded run; race-fit recency window.",
+      "selection": "Lulamba"
     },
     {
-      "course": "Ascot",
-      "horse_id": "hrs_51186828",
+      "course": "Kempton",
+      "horse_id": "hrs_45314556",
       "leg": 7,
       "market_reference_odds": null,
-      "model_probability": 0.12911734990012336,
-      "off": "15:30",
-      "race": "Festive Handicap Hurdle Race (Premier Handicap) (GBB Race)",
-      "rationale": "Transparent baseline rank 1; provisional evidence share 12.91%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
-      "selection": "Pioneer Pete"
+      "model_probability": 0.210785623957731,
+      "off": "15:07",
+      "race": "Ladbrokes 'Grab Today's Free Sports Bet' Novices' Limited Handicap Chase (GBB Race)",
+      "rationale": "Transparent baseline rank 1; provisional evidence share 21.08%. Among the strongest official ratings; won latest recorded run; race-fit recency window.",
+      "selection": "Aguellid"
     }
   ],
   "method": {
@@ -92,15 +92,15 @@
     "note": "Deterministic structured-data baseline using official rating, recent form, weight, recency, age/progression and a bounded Chester draw prior. It is a research baseline, not a validated betting model."
   },
   "model_status": "PROVISIONAL_TRANSPARENT_HEURISTIC",
-  "prediction_id": "itv7-2026-12-19-transparent-baseline-v1",
+  "prediction_id": "itv7-2026-12-26-transparent-baseline-v1",
   "prospective_freeze": true,
   "schema_version": "1.0",
   "source_snapshot": {
     "endpoint": "/v1/racecards/free",
-    "itv7_manifest": "data/racing_api/2026-12-19/itv7/manifest.json",
-    "payload_sha256": "10cdd01c1a4d7a7cdf929e8dabe1306753bd7bd82080222ff4393050342b2a10",
+    "itv7_manifest": "data/racing_api/2026-12-26/itv7/manifest.json",
+    "payload_sha256": "8b5b2057a66c0634430c60cb2d89d98958da8e411c77316ff401e8df6d03d51b",
     "provider": "The Racing API",
-    "retrieved_at_utc": "2026-12-19T06:06:11.122400+00:00"
+    "retrieved_at_utc": "2026-12-26T11:13:47.827399+00:00"
   },
   "status": "FROZEN_PRE_RACE"
 }

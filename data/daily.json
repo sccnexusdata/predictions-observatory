@@ -1,15 +1,15 @@
 {
   "current": {
     "abstentions": 21,
-    "completed_results": 0,
+    "completed_results": 2,
     "date": "2026-12-30",
-    "evaluation_complete": false,
+    "evaluation_complete": true,
     "first_off_utc": "2026-12-30T12:15:00+00:00",
     "generated_at_utc": "2026-12-30T11:05:27.905544+00:00",
-    "missing_winner_sp": 0,
+    "missing_winner_sp": 1,
     "net_units": null,
     "official_selections": 2,
-    "profitability_status": "INCOMPLETE_EVALUATION",
+    "profitability_status": "INCOMPLETE_WINNER_PRICES",
     "prospective_freeze": true,
     "races_reviewed": 23,
     "roi": null,
@@ -35,31 +35,31 @@
         "shadow_selection": "Kamille Au Kanada"
       }
     ],
-    "settled_selections": 0,
+    "settled_selections": 2,
     "status": "FROZEN_PRE_RACE",
-    "units_staked_with_known_return": 0,
-    "wins": 0
+    "units_staked_with_known_return": 1,
+    "wins": 1
   },
-  "generated_at_utc": "2026-12-30T11:07:45.109818+00:00",
+  "generated_at_utc": "2026-12-30T16:29:08.392055+00:00",
   "history": [
     {
       "abstentions": 21,
-      "completed_results": 0,
+      "completed_results": 2,
       "date": "2026-12-30",
-      "evaluation_complete": false,
+      "evaluation_complete": true,
       "first_off_utc": "2026-12-30T12:15:00+00:00",
       "generated_at_utc": "2026-12-30T11:05:27.905544+00:00",
-      "missing_winner_sp": 0,
+      "missing_winner_sp": 1,
       "net_units": null,
       "official_selections": 2,
-      "profitability_status": "INCOMPLETE_EVALUATION",
+      "profitability_status": "INCOMPLETE_WINNER_PRICES",
       "prospective_freeze": true,
       "races_reviewed": 23,
       "roi": null,
-      "settled_selections": 0,
+      "settled_selections": 2,
       "status": "FROZEN_PRE_RACE",
-      "units_staked_with_known_return": 0,
-      "wins": 0
+      "units_staked_with_known_return": 1,
+      "wins": 1
     },
     {
       "abstentions": 23,
@@ -2067,17 +2067,17 @@
     {
       "days_recorded": 28,
       "late_or_invalid_days": 0,
-      "missing_winner_sp": 29,
+      "missing_winner_sp": 30,
       "net_units": null,
       "official_selections": 126,
       "period": "2026-12",
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 28,
       "roi": null,
-      "settled_selections": 119,
-      "strike_rate": 0.243697,
-      "units_staked_with_known_return": 90,
-      "wins": 29
+      "settled_selections": 121,
+      "strike_rate": 0.247934,
+      "units_staked_with_known_return": 91,
+      "wins": 30
     },
     {
       "days_recorded": 30,
@@ -2128,13 +2128,13 @@
   "performance": {
     "betting_roi": null,
     "betting_roi_status": "NOT_CERTIFIED_INCOMPLETE_RESULTS_OR_PRICES",
-    "missing_winner_sp": 75,
+    "missing_winner_sp": 76,
     "official_selections": 462,
-    "result_reconciliation_rate": 0.571429,
-    "settled_selections": 264,
-    "unreconciled_selections": 198,
-    "win_strike_rate_on_evaluated": 0.284091,
-    "wins": 75
+    "result_reconciliation_rate": 0.575758,
+    "settled_selections": 266,
+    "unreconciled_selections": 196,
+    "win_strike_rate_on_evaluated": 0.285714,
+    "wins": 76
   },
   "schema_version": "1.0",
   "scope": "THE_RACING_API_DAILY_FEED",
@@ -2142,17 +2142,17 @@
     {
       "days_recorded": 3,
       "late_or_invalid_days": 0,
-      "missing_winner_sp": 0,
+      "missing_winner_sp": 1,
       "net_units": null,
       "official_selections": 13,
       "period": "2026-W53",
       "profitability_status": "INCOMPLETE_PRICE_OR_RESULT_COVERAGE",
       "prospectively_frozen_days": 3,
       "roi": null,
-      "settled_selections": 11,
-      "strike_rate": 0.0,
-      "units_staked_with_known_return": 11,
-      "wins": 0
+      "settled_selections": 13,
+      "strike_rate": 0.076923,
+      "units_staked_with_known_return": 12,
+      "wins": 1
     },
     {
       "days_recorded": 5,

@@ -2,14 +2,14 @@
   "date": "2026-12-31",
   "evidence": {
     "listing": {
-      "checked_at_utc": "2026-12-31T00:41:07.776557+00:00",
+      "checked_at_utc": "2026-12-31T07:54:36.070149+00:00",
       "date": "2026-12-31",
       "detail": "Expected exactly seven ITV7 legs for 2026-12-31, found 0; looked for heading 'itv7 races for 31st december 2026'; ITV7 headings on the page: ['ITV7 Races for this Saturday', 'ITV7 Races for Saturday 26th December 2026 (Aintree. Kempton & Wetherby)', 'ITV7 Explained: What is it & How Do You Play?', 'Non-Broadcast ITV7 Competitions', 'ITV7 vs Accumulator Bets']",
       "outcome": "NOT_LISTED",
       "source": "https://www.saturdayracingtips.co.uk/itv7/"
     }
   },
-  "generated_at_utc": "2026-12-31T00:41:08.052169+00:00",
+  "generated_at_utc": "2026-12-31T07:54:36.499765+00:00",
   "message": "No ITV7 card for this date. No prediction was generated.",
   "schema_version": "1.1",
   "state": "NO_ROUND_LISTED"

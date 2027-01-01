@@ -97,7 +97,7 @@
     "prospective_freeze": true,
     "state": "EVALUATED"
   },
-  "generated_at_utc": "2027-01-01T00:57:32.982451+00:00",
+  "generated_at_utc": "2027-01-01T16:55:13.781571+00:00",
   "latest_card": {
     "date": "2026-12-26",
     "races": [
@@ -401,7 +401,7 @@
     "discipline": "Prospective prediction research",
     "latest_frozen_prediction": "2026-12-26",
     "latest_racecard_snapshot": "2027-01-01",
-    "latest_results_snapshot": "2026-12-31",
+    "latest_results_snapshot": "2027-01-01",
     "name": "SCC PREDICTIONS",
     "status": "RESEARCH / FORWARD VALIDATION"
   },
